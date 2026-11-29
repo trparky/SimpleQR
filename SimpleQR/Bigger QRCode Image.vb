@@ -1,11 +1,11 @@
-﻿Public Class BigImage
+Public Class BigImage
     Public textToEncode As String
     Public errorCorrection As ZXing.QrCode.Internal.ErrorCorrectionLevel
 
     Sub GenerateImage()
         If Not String.IsNullOrWhiteSpace(textToEncode) AndAlso errorCorrection IsNot Nothing Then
             Try
-                Dim writer As New ZXing.BarcodeWriter
+                Dim writer As New ZXing.Windows.Compatibility.BarcodeWriter
                 With writer
                     .Options.Width = qrCodeImage.Size.Width
                     .Options.Height = qrCodeImage.Size.Height
@@ -69,7 +69,7 @@
                 Exit Sub
             End If
 
-            Dim writer As New ZXing.BarcodeWriter
+            Dim writer As New ZXing.Windows.Compatibility.BarcodeWriter
             With writer
                 .Options.PureBarcode = True
                 .Options.Margin = 0

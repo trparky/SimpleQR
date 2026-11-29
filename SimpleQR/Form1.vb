@@ -1,4 +1,4 @@
-﻿Imports System.IO
+Imports System.IO
 Imports System.Text
 Imports SimpleQR.checkForUpdates
 
@@ -115,7 +115,7 @@ Text to Encode (Max: {0})"
             qrCodeImage.Image = Nothing
         Else
             Try
-                Dim writer As New ZXing.BarcodeWriter
+                Dim writer As New ZXing.Windows.Compatibility.BarcodeWriter
                 With writer
                     .Options.Width = 200
                     .Options.Height = 200
@@ -162,7 +162,7 @@ Text to Encode (Max: {0})"
                 Exit Sub
             End If
 
-            Dim writer As New ZXing.BarcodeWriter
+            Dim writer As New ZXing.Windows.Compatibility.BarcodeWriter
             With writer
                 .Options.PureBarcode = True
                 .Options.Margin = 0
@@ -214,7 +214,7 @@ Text to Encode (Max: {0})"
             .FileName = ""
         End With
 
-        If OpenFileDialog1.ShowDialog = Windows.Forms.DialogResult.OK Then
+        If OpenFileDialog1.ShowDialog = Global.System.Windows.Forms.DialogResult.OK Then
             Using bitMap As New Bitmap(OpenFileDialog1.FileName)
                 DecodeFromImage(bitMap)
             End Using
@@ -262,7 +262,7 @@ Text to Encode (Max: {0})"
 
     Private Sub BtnDecodeFromScreenShot_Click(sender As Object, e As EventArgs) Handles btnDecodeFromScreenShot.Click
         Using imgScreenShot As Image = SnippingTool.Snip()
-            Dim decoder As New ZXing.BarcodeReader
+            Dim decoder As New ZXing.Windows.Compatibility.BarcodeReader
             With decoder
                 .Options.TryHarder = True
                 .Options.TryInverted = True
@@ -320,7 +320,7 @@ Text to Encode (Max: {0})"
     End Sub
 
     Private Sub DecodeFromImage(ByRef image As Bitmap)
-        Dim decoder As New ZXing.BarcodeReader
+        Dim decoder As New ZXing.Windows.Compatibility.BarcodeReader
 
         With decoder
             .Options.TryHarder = True
