@@ -9,6 +9,8 @@ dotnet restore '.\SimpleQR.sln'
 dotnet build '.\SimpleQR.sln' --configuration Release
 ```
 
+The project builds self-contained for Windows x64 by default, including for local test builds. The executable and required runtime files are in `SimpleQR\bin\Release\net10.0-windows10.0.19041.0\win-x64\`. Keep those files together when running the executable.
+
 To create a self-contained Windows x64 release that does not require users to install .NET separately:
 
 ```powershell
