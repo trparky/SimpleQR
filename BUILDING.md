@@ -1,27 +1,18 @@
-## Building from Source
+## Building from source
 
-### Prerequisites
-Install dependencies using winget:
+SimpleQR is a Windows Forms application targeting .NET 10 on Windows 10 version 2004 or later.
+
+Install the .NET 10 SDK and, if using Visual Studio, the .NET desktop development workload. From the repository root, run:
+
 ```powershell
-winget install -e --id Git.Git
-winget install -e --id Microsoft.NuGet
-winget install -e --id Microsoft.VisualStudio.2022.BuildTools --override "--quiet --wait --add Microsoft.VisualStudio.Workload.MSBuildTools --add Microsoft.VisualStudio.Workload.NetDesktopBuildTools --includeRecommended"
-winget install -e --id Microsoft.DotNet.Framework.DeveloperPack_4 --version 4.8.1
+dotnet restore '.\SimpleQR.sln'
+dotnet build '.\SimpleQR.sln' --configuration Release
 ```
 
-### Clone the Repository
+To create a self-contained Windows x64 release that does not require users to install .NET separately:
+
 ```powershell
-git clone https://github.com/trparky/SimpleQR.git
-cd .\SimpleQR\
+dotnet publish '.\SimpleQR\SimpleQR.vbproj' --configuration Release --runtime win-x64 --self-contained true --output '.\publish'
 ```
 
-### Restore Required Packages
-```powershell
-nuget restore ".\SimpleQR.sln"
-```
-
-### Compile Time
-```powershell
-& "C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Current\Bin\MSBuild.exe" ".\SimpleQR.sln" /t:Rebuild /p:Configuration=Debug
-& "C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Current\Bin\MSBuild.exe" ".\SimpleQR.sln" /t:Rebuild /p:Configuration=Release
-```
+Zip all files in `publish` for distribution. Test QR generation and decoding, image saving, clipboard and screen capture, and update checks on Windows before release.
