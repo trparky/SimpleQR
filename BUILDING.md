@@ -1,18 +1,25 @@
-## Building from source
+## Building from Source
 
-SimpleQR is a Windows Forms application targeting .NET 10 on Windows 10 version 2004 or later.
+### Prerequisites
+Install dependencies using winget:
+```powershell
+winget install -e --id Git.Git
+winget install -e --id Microsoft.DotNet.SDK.10
+```
 
-Install the .NET 10 SDK and, if using Visual Studio, the .NET desktop development workload. From the repository root, run:
+### Clone the Repository
+```powershell
+git clone https://github.com/trparky/SimpleQR.git
+cd .\SimpleQR\
+```
 
+### Restore Required Packages
 ```powershell
 dotnet restore '.\SimpleQR.sln'
-dotnet build '.\SimpleQR.sln' --configuration Release
 ```
 
-To create a self-contained Windows x64 release that does not require users to install .NET separately:
-
+### Compile Time
 ```powershell
+dotnet build '.\SimpleQR.sln' --configuration Release
 dotnet publish '.\SimpleQR\SimpleQR.vbproj' --configuration Release --runtime win-x64 --self-contained true --output '.\publish'
 ```
-
-Zip all files in `publish` for distribution. Test QR generation and decoding, image saving, clipboard and screen capture, and update checks on Windows before release.
