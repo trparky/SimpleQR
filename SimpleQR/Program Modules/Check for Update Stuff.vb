@@ -16,10 +16,6 @@ Namespace checkForUpdates
         Public ReadOnly versionInfo As New Version(Application.ProductVersion)
         Public ReadOnly versionString As String = $"{versionInfo.Major}.{versionInfo.Minor} Build {versionInfo.Build}"
 
-        Sub New()
-            If IsDebugBuild() And versionInfo.Revision <> 0 Then versionString &= $" (Debug Build {versionInfo.Revision})"
-        End Sub
-
         Private Function IsDebugBuild() As Boolean
 #If DEBUG Then
             Return True
