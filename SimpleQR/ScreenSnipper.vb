@@ -30,7 +30,7 @@
     End Sub
 
     Public Property Image As Image
-    Private rcSelect As Rectangle = New Rectangle()
+    Private rcSelect As New Rectangle()
     Private pntStart As Point
     Private screenOffset As Point
 
@@ -73,7 +73,7 @@
             e.Graphics.FillRectangle(br, New Rectangle(x1, y2, x2 - x1, Height - y2))
         End Using
 
-        Using pen As Pen = New Pen(Color.Red, 3)
+        Using pen As New Pen(Color.Red, 3)
             e.Graphics.DrawRectangle(pen, rcSelect)
         End Using
     End Sub
