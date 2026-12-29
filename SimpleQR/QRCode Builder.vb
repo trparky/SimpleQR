@@ -128,11 +128,11 @@
         End If
 
         StrQRCodeData = "otpauth://"
-        StrQRCodeData &= $"{If(radHOTP.Checked, "hotp", "totp")}/{Uri.EscapeUriString(txtServiceName.Text.Trim)}"
+        StrQRCodeData &= $"{If(radHOTP.Checked, "hotp", "totp")}/{Uri.EscapeDataString(txtServiceName.Text.Trim)}"
 
-        If Not String.IsNullOrWhiteSpace(txtAccountName.Text.Trim) Then StrQRCodeData &= $":{Uri.EscapeUriString(txtAccountName.Text.Trim)}"
+        If Not String.IsNullOrWhiteSpace(txtAccountName.Text.Trim) Then StrQRCodeData &= $":{Uri.EscapeDataString(txtAccountName.Text.Trim)}"
         StrQRCodeData &= $"?secret={txtSecret.Text.Trim}"
-        If Not String.IsNullOrWhiteSpace(txtIssuer.Text.Trim) Then StrQRCodeData &= $"&issuer={Uri.EscapeUriString(txtIssuer.Text.Trim)}"
+        If Not String.IsNullOrWhiteSpace(txtIssuer.Text.Trim) Then StrQRCodeData &= $"&issuer={Uri.EscapeDataString(txtIssuer.Text.Trim)}"
         If radTOTP.Checked And period <> 30 Then StrQRCodeData &= $"&period={period}"
         If digits <> 6 Then StrQRCodeData &= $"&digits={digits}"
 
@@ -141,11 +141,11 @@
 
     Private Sub BtnCreateWiFiQRCode_Click(sender As Object, e As EventArgs) Handles btnCreateWiFiQRCode.Click
         If radioNone.Checked Then
-            StrQRCodeData = $"WIFI:T:nopass;S:{Uri.EscapeUriString(txtSSID.Text.Trim)};P:;H:{If(chkHidden.Checked, "true", "false")};"
+            StrQRCodeData = $"WIFI:T:nopass;S:{Uri.EscapeDataString(txtSSID.Text.Trim)};P:;H:{If(chkHidden.Checked, "true", "false")};"
         ElseIf radioWEP.Checked Then
-            StrQRCodeData = $"WIFI:T:WEP;S:{Uri.EscapeUriString(txtSSID.Text.Trim)};P:{txtNetworkPassword.Text.Trim};H:{If(chkHidden.Checked, "true", "false")};"
+            StrQRCodeData = $"WIFI:T:WEP;S:{Uri.EscapeDataString(txtSSID.Text.Trim)};P:{txtNetworkPassword.Text.Trim};H:{If(chkHidden.Checked, "true", "false")};"
         ElseIf radioWPA.Checked Then
-            StrQRCodeData = $"WIFI:T:WPA;S:{Uri.EscapeUriString(txtSSID.Text.Trim)};P:{txtNetworkPassword.Text.Trim};H:{If(chkHidden.Checked, "true", "false")};"
+            StrQRCodeData = $"WIFI:T:WPA;S:{Uri.EscapeDataString(txtSSID.Text.Trim)};P:{txtNetworkPassword.Text.Trim};H:{If(chkHidden.Checked, "true", "false")};"
         End If
 
         Close()
