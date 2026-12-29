@@ -22,367 +22,393 @@ Partial Class QRCode_Builder
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
-        Me.components = New System.ComponentModel.Container()
+        components = New ComponentModel.Container()
         Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(QRCode_Builder))
-        Me.line = New System.Windows.Forms.Label()
-        Me.Label5 = New System.Windows.Forms.Label()
-        Me.TabControl1 = New System.Windows.Forms.TabControl()
-        Me.TabPage1 = New System.Windows.Forms.TabPage()
-        Me.txtNetworkPassword = New System.Windows.Forms.TextBox()
-        Me.btnCreateWiFiQRCode = New System.Windows.Forms.Button()
-        Me.lblNetworkPassword = New System.Windows.Forms.Label()
-        Me.radioNone = New System.Windows.Forms.RadioButton()
-        Me.radioWPA = New System.Windows.Forms.RadioButton()
-        Me.radioWEP = New System.Windows.Forms.RadioButton()
-        Me.txtSSID = New System.Windows.Forms.TextBox()
-        Me.Label1 = New System.Windows.Forms.Label()
-        Me.TabPage2 = New System.Windows.Forms.TabPage()
-        Me.txtDigits = New System.Windows.Forms.TextBox()
-        Me.Label7 = New System.Windows.Forms.Label()
-        Me.txtPeriod = New System.Windows.Forms.TextBox()
-        Me.Label6 = New System.Windows.Forms.Label()
-        Me.radHOTP = New System.Windows.Forms.RadioButton()
-        Me.radTOTP = New System.Windows.Forms.RadioButton()
-        Me.btnCreateTOTPQRCode = New System.Windows.Forms.Button()
-        Me.txtIssuer = New System.Windows.Forms.TextBox()
-        Me.Label4 = New System.Windows.Forms.Label()
-        Me.txtSecret = New System.Windows.Forms.TextBox()
-        Me.Label3 = New System.Windows.Forms.Label()
-        Me.txtAccountName = New System.Windows.Forms.TextBox()
-        Me.Label8 = New System.Windows.Forms.Label()
-        Me.txtServiceName = New System.Windows.Forms.TextBox()
-        Me.Label9 = New System.Windows.Forms.Label()
-        Me.ToolTip = New System.Windows.Forms.ToolTip(Me.components)
-        Me.chkHidden = New System.Windows.Forms.CheckBox()
-        Me.TabControl1.SuspendLayout()
-        Me.TabPage1.SuspendLayout()
-        Me.TabPage2.SuspendLayout()
-        Me.SuspendLayout()
-        '
-        'line
-        '
-        Me.line.BackColor = System.Drawing.Color.Black
-        Me.line.Location = New System.Drawing.Point(0, 84)
-        Me.line.Name = "line"
-        Me.line.Size = New System.Drawing.Size(329, 1)
-        Me.line.TabIndex = 4
-        '
-        'Label5
-        '
-        Me.Label5.AutoSize = True
-        Me.Label5.Location = New System.Drawing.Point(7, 10)
-        Me.Label5.Name = "Label5"
-        Me.Label5.Size = New System.Drawing.Size(299, 65)
-        Me.Label5.TabIndex = 3
-        Me.Label5.Text = resources.GetString("Label5.Text")
-        '
-        'TabControl1
-        '
-        Me.TabControl1.Anchor = CType((((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Bottom) _
-            Or System.Windows.Forms.AnchorStyles.Left) _
-            Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
-        Me.TabControl1.Controls.Add(Me.TabPage1)
-        Me.TabControl1.Controls.Add(Me.TabPage2)
-        Me.TabControl1.Location = New System.Drawing.Point(3, 88)
-        Me.TabControl1.Name = "TabControl1"
-        Me.TabControl1.SelectedIndex = 0
-        Me.TabControl1.Size = New System.Drawing.Size(326, 171)
-        Me.TabControl1.TabIndex = 5
-        '
-        'TabPage1
-        '
-        Me.TabPage1.BackColor = System.Drawing.SystemColors.Control
-        Me.TabPage1.Controls.Add(Me.chkHidden)
-        Me.TabPage1.Controls.Add(Me.txtNetworkPassword)
-        Me.TabPage1.Controls.Add(Me.btnCreateWiFiQRCode)
-        Me.TabPage1.Controls.Add(Me.lblNetworkPassword)
-        Me.TabPage1.Controls.Add(Me.radioNone)
-        Me.TabPage1.Controls.Add(Me.radioWPA)
-        Me.TabPage1.Controls.Add(Me.radioWEP)
-        Me.TabPage1.Controls.Add(Me.txtSSID)
-        Me.TabPage1.Controls.Add(Me.Label1)
-        Me.TabPage1.Location = New System.Drawing.Point(4, 22)
-        Me.TabPage1.Name = "TabPage1"
-        Me.TabPage1.Padding = New System.Windows.Forms.Padding(3)
-        Me.TabPage1.Size = New System.Drawing.Size(318, 145)
-        Me.TabPage1.TabIndex = 0
-        Me.TabPage1.Text = "WiFi"
-        '
-        'txtNetworkPassword
-        '
-        Me.txtNetworkPassword.Enabled = False
-        Me.txtNetworkPassword.Location = New System.Drawing.Point(10, 91)
-        Me.txtNetworkPassword.Name = "txtNetworkPassword"
-        Me.txtNetworkPassword.Size = New System.Drawing.Size(294, 20)
-        Me.txtNetworkPassword.TabIndex = 17
-        '
-        'btnCreateWiFiQRCode
-        '
-        Me.btnCreateWiFiQRCode.Enabled = False
-        Me.btnCreateWiFiQRCode.Location = New System.Drawing.Point(8, 117)
-        Me.btnCreateWiFiQRCode.Name = "btnCreateWiFiQRCode"
-        Me.btnCreateWiFiQRCode.Size = New System.Drawing.Size(296, 23)
-        Me.btnCreateWiFiQRCode.TabIndex = 16
-        Me.btnCreateWiFiQRCode.Text = "Create WiFi QRCode"
-        Me.btnCreateWiFiQRCode.UseVisualStyleBackColor = True
-        '
-        'lblNetworkPassword
-        '
-        Me.lblNetworkPassword.AutoSize = True
-        Me.lblNetworkPassword.Location = New System.Drawing.Point(5, 75)
-        Me.lblNetworkPassword.Name = "lblNetworkPassword"
-        Me.lblNetworkPassword.Size = New System.Drawing.Size(146, 13)
-        Me.lblNetworkPassword.TabIndex = 15
-        Me.lblNetworkPassword.Text = "Network Password (Disabled)"
-        '
-        'radioNone
-        '
-        Me.radioNone.AutoSize = True
-        Me.radioNone.Checked = True
-        Me.radioNone.Location = New System.Drawing.Point(8, 45)
-        Me.radioNone.Name = "radioNone"
-        Me.radioNone.Size = New System.Drawing.Size(125, 17)
-        Me.radioNone.TabIndex = 14
-        Me.radioNone.TabStop = True
-        Me.radioNone.Text = "None/Open Network"
-        Me.ToolTip.SetToolTip(Me.radioNone, "WARNING!!!" & Global.Microsoft.VisualBasic.ChrW(13) & Global.Microsoft.VisualBasic.ChrW(10) & Global.Microsoft.VisualBasic.ChrW(13) & Global.Microsoft.VisualBasic.ChrW(10) & "Leaving your network open without encryption will put" & Global.Microsoft.VisualBasic.ChrW(13) & Global.Microsoft.VisualBasic.ChrW(10) & "your network" &
-        " at risk of being hacked and/or exploited." & Global.Microsoft.VisualBasic.ChrW(13) & Global.Microsoft.VisualBasic.ChrW(10) & Global.Microsoft.VisualBasic.ChrW(13) & Global.Microsoft.VisualBasic.ChrW(10) & "If at all possible, use WPA/WPA2.")
-        Me.radioNone.UseVisualStyleBackColor = True
-        '
-        'radioWPA
-        '
-        Me.radioWPA.AutoSize = True
-        Me.radioWPA.Location = New System.Drawing.Point(195, 45)
-        Me.radioWPA.Name = "radioWPA"
-        Me.radioWPA.Size = New System.Drawing.Size(122, 17)
-        Me.radioWPA.TabIndex = 13
-        Me.radioWPA.Text = "WPA/WPA2/WPA3"
-        Me.ToolTip.SetToolTip(Me.radioWPA, "Highly Recommended!!!")
-        Me.radioWPA.UseVisualStyleBackColor = True
-        '
-        'radioWEP
-        '
-        Me.radioWEP.AutoSize = True
-        Me.radioWEP.Location = New System.Drawing.Point(139, 45)
-        Me.radioWEP.Name = "radioWEP"
-        Me.radioWEP.Size = New System.Drawing.Size(50, 17)
-        Me.radioWEP.TabIndex = 12
-        Me.radioWEP.Text = "WEP"
-        Me.ToolTip.SetToolTip(Me.radioWEP, "WARNING!!!" & Global.Microsoft.VisualBasic.ChrW(13) & Global.Microsoft.VisualBasic.ChrW(10) & Global.Microsoft.VisualBasic.ChrW(13) & Global.Microsoft.VisualBasic.ChrW(10) & "This encryption setting for WiFi networks is HIGHLY not" & Global.Microsoft.VisualBasic.ChrW(13) & Global.Microsoft.VisualBasic.ChrW(10) & "recommende" &
-        "d. Please use WPA/WPA2 instead.")
-        Me.radioWEP.UseVisualStyleBackColor = True
-        '
-        'txtSSID
-        '
-        Me.txtSSID.Location = New System.Drawing.Point(10, 19)
-        Me.txtSSID.Name = "txtSSID"
-        Me.txtSSID.Size = New System.Drawing.Size(294, 20)
-        Me.txtSSID.TabIndex = 11
-        '
-        'Label1
-        '
-        Me.Label1.AutoSize = True
-        Me.Label1.Location = New System.Drawing.Point(5, 3)
-        Me.Label1.Name = "Label1"
-        Me.Label1.Size = New System.Drawing.Size(142, 13)
-        Me.Label1.TabIndex = 10
-        Me.Label1.Text = "WiFi Network Name or SSID"
-        '
-        'TabPage2
-        '
-        Me.TabPage2.BackColor = System.Drawing.SystemColors.Control
-        Me.TabPage2.Controls.Add(Me.txtDigits)
-        Me.TabPage2.Controls.Add(Me.Label7)
-        Me.TabPage2.Controls.Add(Me.txtPeriod)
-        Me.TabPage2.Controls.Add(Me.Label6)
-        Me.TabPage2.Controls.Add(Me.radHOTP)
-        Me.TabPage2.Controls.Add(Me.radTOTP)
-        Me.TabPage2.Controls.Add(Me.btnCreateTOTPQRCode)
-        Me.TabPage2.Controls.Add(Me.txtIssuer)
-        Me.TabPage2.Controls.Add(Me.Label4)
-        Me.TabPage2.Controls.Add(Me.txtSecret)
-        Me.TabPage2.Controls.Add(Me.Label3)
-        Me.TabPage2.Controls.Add(Me.txtAccountName)
-        Me.TabPage2.Controls.Add(Me.Label8)
-        Me.TabPage2.Controls.Add(Me.txtServiceName)
-        Me.TabPage2.Controls.Add(Me.Label9)
-        Me.TabPage2.Location = New System.Drawing.Point(4, 22)
-        Me.TabPage2.Name = "TabPage2"
-        Me.TabPage2.Padding = New System.Windows.Forms.Padding(3)
-        Me.TabPage2.Size = New System.Drawing.Size(318, 145)
-        Me.TabPage2.TabIndex = 1
-        Me.TabPage2.Text = "TOTP"
-        '
-        'txtDigits
-        '
-        Me.txtDigits.ForeColor = System.Drawing.SystemColors.WindowText
-        Me.txtDigits.Location = New System.Drawing.Point(245, 157)
-        Me.txtDigits.Name = "txtDigits"
-        Me.txtDigits.Size = New System.Drawing.Size(58, 20)
-        Me.txtDigits.TabIndex = 28
-        Me.txtDigits.Text = "6"
-        '
-        'Label7
-        '
-        Me.Label7.AutoSize = True
-        Me.Label7.Location = New System.Drawing.Point(200, 160)
-        Me.Label7.Name = "Label7"
-        Me.Label7.Size = New System.Drawing.Size(36, 13)
-        Me.Label7.TabIndex = 29
-        Me.Label7.Text = "Digits:"
-        '
-        'txtPeriod
-        '
-        Me.txtPeriod.ForeColor = System.Drawing.SystemColors.WindowText
-        Me.txtPeriod.Location = New System.Drawing.Point(51, 157)
-        Me.txtPeriod.Name = "txtPeriod"
-        Me.txtPeriod.Size = New System.Drawing.Size(58, 20)
-        Me.txtPeriod.TabIndex = 27
-        Me.txtPeriod.Text = "30"
-        '
-        'Label6
-        '
-        Me.Label6.AutoSize = True
-        Me.Label6.Location = New System.Drawing.Point(5, 160)
-        Me.Label6.Name = "Label6"
-        Me.Label6.Size = New System.Drawing.Size(40, 13)
-        Me.Label6.TabIndex = 20
-        Me.Label6.Text = "Period:"
-        '
-        'radHOTP
-        '
-        Me.radHOTP.AutoSize = True
-        Me.radHOTP.Location = New System.Drawing.Point(242, 130)
-        Me.radHOTP.Name = "radHOTP"
-        Me.radHOTP.Size = New System.Drawing.Size(55, 17)
-        Me.radHOTP.TabIndex = 26
-        Me.radHOTP.Text = "HOTP"
-        Me.radHOTP.UseVisualStyleBackColor = True
-        '
-        'radTOTP
-        '
-        Me.radTOTP.AutoSize = True
-        Me.radTOTP.Checked = True
-        Me.radTOTP.Location = New System.Drawing.Point(8, 130)
-        Me.radTOTP.Name = "radTOTP"
-        Me.radTOTP.Size = New System.Drawing.Size(228, 17)
-        Me.radTOTP.TabIndex = 25
-        Me.radTOTP.TabStop = True
-        Me.radTOTP.Text = "TOTP (Default, this is the most typical type)"
-        Me.radTOTP.UseVisualStyleBackColor = True
-        '
-        'btnCreateTOTPQRCode
-        '
-        Me.btnCreateTOTPQRCode.Enabled = False
-        Me.btnCreateTOTPQRCode.Location = New System.Drawing.Point(3, 183)
-        Me.btnCreateTOTPQRCode.Name = "btnCreateTOTPQRCode"
-        Me.btnCreateTOTPQRCode.Size = New System.Drawing.Size(300, 23)
-        Me.btnCreateTOTPQRCode.TabIndex = 30
-        Me.btnCreateTOTPQRCode.Text = "Create TOTP QRCode"
-        Me.btnCreateTOTPQRCode.UseVisualStyleBackColor = True
-        '
-        'txtIssuer
-        '
-        Me.txtIssuer.ForeColor = System.Drawing.Color.Gray
-        Me.txtIssuer.Location = New System.Drawing.Point(88, 95)
-        Me.txtIssuer.Name = "txtIssuer"
-        Me.txtIssuer.Size = New System.Drawing.Size(215, 20)
-        Me.txtIssuer.TabIndex = 24
-        Me.txtIssuer.Text = "ex: Microsoft"
-        '
-        'Label4
-        '
-        Me.Label4.AutoSize = True
-        Me.Label4.Location = New System.Drawing.Point(5, 95)
-        Me.Label4.Name = "Label4"
-        Me.Label4.Size = New System.Drawing.Size(52, 26)
-        Me.Label4.TabIndex = 19
-        Me.Label4.Text = "Issuer:" & Global.Microsoft.VisualBasic.ChrW(13) & Global.Microsoft.VisualBasic.ChrW(10) & "(Optional)"
-        '
-        'txtSecret
-        '
-        Me.txtSecret.ForeColor = System.Drawing.Color.Gray
-        Me.txtSecret.Location = New System.Drawing.Point(88, 57)
-        Me.txtSecret.Name = "txtSecret"
-        Me.txtSecret.Size = New System.Drawing.Size(215, 20)
-        Me.txtSecret.TabIndex = 23
-        Me.txtSecret.Text = "Required"
-        '
-        'Label3
-        '
-        Me.Label3.AutoSize = True
-        Me.Label3.Location = New System.Drawing.Point(5, 60)
-        Me.Label3.Name = "Label3"
-        Me.Label3.Size = New System.Drawing.Size(56, 26)
-        Me.Label3.TabIndex = 18
-        Me.Label3.Text = "Secret:" & Global.Microsoft.VisualBasic.ChrW(13) & Global.Microsoft.VisualBasic.ChrW(10) & "(Required)"
-        '
-        'txtAccountName
-        '
-        Me.txtAccountName.ForeColor = System.Drawing.Color.Gray
-        Me.txtAccountName.Location = New System.Drawing.Point(88, 25)
-        Me.txtAccountName.Name = "txtAccountName"
-        Me.txtAccountName.Size = New System.Drawing.Size(215, 20)
-        Me.txtAccountName.TabIndex = 22
-        Me.txtAccountName.Text = "ex: someone@somedomain.com"
-        '
-        'Label8
-        '
-        Me.Label8.AutoSize = True
-        Me.Label8.Location = New System.Drawing.Point(5, 28)
-        Me.Label8.Name = "Label8"
-        Me.Label8.Size = New System.Drawing.Size(81, 26)
-        Me.Label8.TabIndex = 17
-        Me.Label8.Text = "Account Name:" & Global.Microsoft.VisualBasic.ChrW(13) & Global.Microsoft.VisualBasic.ChrW(10) & "(Optional)"
-        '
-        'txtServiceName
-        '
-        Me.txtServiceName.ForeColor = System.Drawing.Color.Gray
-        Me.txtServiceName.Location = New System.Drawing.Point(88, 3)
-        Me.txtServiceName.Name = "txtServiceName"
-        Me.txtServiceName.Size = New System.Drawing.Size(215, 20)
-        Me.txtServiceName.TabIndex = 21
-        Me.txtServiceName.Text = "ex: Microsoft"
-        '
-        'Label9
-        '
-        Me.Label9.AutoSize = True
-        Me.Label9.Location = New System.Drawing.Point(5, 6)
-        Me.Label9.Name = "Label9"
-        Me.Label9.Size = New System.Drawing.Size(77, 13)
-        Me.Label9.TabIndex = 16
-        Me.Label9.Text = "Service Name:"
-        '
-        'chkHidden
-        '
-        Me.chkHidden.AutoSize = True
-        Me.chkHidden.Location = New System.Drawing.Point(195, 74)
-        Me.chkHidden.Name = "chkHidden"
-        Me.chkHidden.Size = New System.Drawing.Size(109, 17)
-        Me.chkHidden.TabIndex = 18
-        Me.chkHidden.Text = "Hidden Network?"
-        Me.ToolTip.SetToolTip(Me.chkHidden, "Check this box if the SSID is hidden when scanning for WiFi networks.")
-        Me.chkHidden.UseVisualStyleBackColor = True
-        '
-        'QRCode_Builder
-        '
-        Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
-        Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(329, 266)
-        Me.Controls.Add(Me.TabControl1)
-        Me.Controls.Add(Me.line)
-        Me.Controls.Add(Me.Label5)
-        Me.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle
-        Me.MaximizeBox = False
-        Me.Name = "QRCode_Builder"
-        Me.Text = "QRCode Builder"
-        Me.TabControl1.ResumeLayout(False)
-        Me.TabPage1.ResumeLayout(False)
-        Me.TabPage1.PerformLayout()
-        Me.TabPage2.ResumeLayout(False)
-        Me.TabPage2.PerformLayout()
-        Me.ResumeLayout(False)
-        Me.PerformLayout()
+        line = New Label()
+        Label5 = New Label()
+        TabControl1 = New TabControl()
+        TabPage1 = New TabPage()
+        chkHidden = New CheckBox()
+        txtNetworkPassword = New TextBox()
+        btnCreateWiFiQRCode = New Button()
+        lblNetworkPassword = New Label()
+        radioNone = New RadioButton()
+        radioWPA = New RadioButton()
+        radioWEP = New RadioButton()
+        txtSSID = New TextBox()
+        Label1 = New Label()
+        TabPage2 = New TabPage()
+        txtDigits = New TextBox()
+        Label7 = New Label()
+        txtPeriod = New TextBox()
+        Label6 = New Label()
+        radHOTP = New RadioButton()
+        radTOTP = New RadioButton()
+        btnCreateTOTPQRCode = New Button()
+        txtIssuer = New TextBox()
+        Label4 = New Label()
+        txtSecret = New TextBox()
+        Label3 = New Label()
+        txtAccountName = New TextBox()
+        Label8 = New Label()
+        txtServiceName = New TextBox()
+        Label9 = New Label()
+        ToolTip = New ToolTip(components)
+        TabControl1.SuspendLayout()
+        TabPage1.SuspendLayout()
+        TabPage2.SuspendLayout()
+        SuspendLayout()
+        ' 
+        ' line
+        ' 
+        line.BackColor = Color.Black
+        line.Location = New Point(0, 97)
+        line.Margin = New Padding(4, 0, 4, 0)
+        line.Name = "line"
+        line.Size = New Size(384, 1)
+        line.TabIndex = 4
+        ' 
+        ' Label5
+        ' 
+        Label5.AutoSize = True
+        Label5.Location = New Point(8, 12)
+        Label5.Margin = New Padding(4, 0, 4, 0)
+        Label5.Name = "Label5"
+        Label5.Size = New Size(343, 75)
+        Label5.TabIndex = 3
+        Label5.Text = resources.GetString("Label5.Text")
+        ' 
+        ' TabControl1
+        ' 
+        TabControl1.Anchor = AnchorStyles.Top Or AnchorStyles.Bottom Or AnchorStyles.Left Or AnchorStyles.Right
+        TabControl1.Controls.Add(TabPage1)
+        TabControl1.Controls.Add(TabPage2)
+        TabControl1.Location = New Point(4, 102)
+        TabControl1.Margin = New Padding(4, 3, 4, 3)
+        TabControl1.Name = "TabControl1"
+        TabControl1.SelectedIndex = 0
+        TabControl1.Size = New Size(380, 197)
+        TabControl1.TabIndex = 5
+        ' 
+        ' TabPage1
+        ' 
+        TabPage1.BackColor = SystemColors.Control
+        TabPage1.Controls.Add(chkHidden)
+        TabPage1.Controls.Add(txtNetworkPassword)
+        TabPage1.Controls.Add(btnCreateWiFiQRCode)
+        TabPage1.Controls.Add(lblNetworkPassword)
+        TabPage1.Controls.Add(radioNone)
+        TabPage1.Controls.Add(radioWPA)
+        TabPage1.Controls.Add(radioWEP)
+        TabPage1.Controls.Add(txtSSID)
+        TabPage1.Controls.Add(Label1)
+        TabPage1.Location = New Point(4, 24)
+        TabPage1.Margin = New Padding(4, 3, 4, 3)
+        TabPage1.Name = "TabPage1"
+        TabPage1.Padding = New Padding(4, 3, 4, 3)
+        TabPage1.Size = New Size(372, 169)
+        TabPage1.TabIndex = 0
+        TabPage1.Text = "WiFi"
+        ' 
+        ' txtNetworkPassword
+        ' 
+        txtNetworkPassword.Enabled = False
+        txtNetworkPassword.Location = New Point(12, 105)
+        txtNetworkPassword.Margin = New Padding(4, 3, 4, 3)
+        txtNetworkPassword.Name = "txtNetworkPassword"
+        txtNetworkPassword.Size = New Size(351, 23)
+        txtNetworkPassword.TabIndex = 17
+        ' 
+        ' btnCreateWiFiQRCode
+        ' 
+        btnCreateWiFiQRCode.Enabled = False
+        btnCreateWiFiQRCode.Location = New Point(9, 135)
+        btnCreateWiFiQRCode.Margin = New Padding(4, 3, 4, 3)
+        btnCreateWiFiQRCode.Name = "btnCreateWiFiQRCode"
+        btnCreateWiFiQRCode.Size = New Size(354, 27)
+        btnCreateWiFiQRCode.TabIndex = 16
+        btnCreateWiFiQRCode.Text = "Create WiFi QRCode"
+        btnCreateWiFiQRCode.UseVisualStyleBackColor = True
+        ' 
+        ' lblNetworkPassword
+        ' 
+        lblNetworkPassword.AutoSize = True
+        lblNetworkPassword.Location = New Point(6, 87)
+        lblNetworkPassword.Margin = New Padding(4, 0, 4, 0)
+        lblNetworkPassword.Name = "lblNetworkPassword"
+        lblNetworkPassword.Size = New Size(161, 15)
+        lblNetworkPassword.TabIndex = 15
+        lblNetworkPassword.Text = "Network Password (Disabled)"
+        ' 
+        ' radioNone
+        ' 
+        radioNone.AutoSize = True
+        radioNone.Checked = True
+        radioNone.Location = New Point(9, 52)
+        radioNone.Margin = New Padding(4, 3, 4, 3)
+        radioNone.Name = "radioNone"
+        radioNone.Size = New Size(136, 19)
+        radioNone.TabIndex = 14
+        radioNone.TabStop = True
+        radioNone.Text = "None/Open Network"
+        ToolTip.SetToolTip(radioNone, "WARNING!!!" & vbCrLf & vbCrLf & "Leaving your network open without encryption will put" & vbCrLf & "your network at risk of being hacked and/or exploited." & vbCrLf & vbCrLf & "If at all possible, use WPA/WPA2.")
+        radioNone.UseVisualStyleBackColor = True
+        ' 
+        ' radioWPA
+        ' 
+        radioWPA.AutoSize = True
+        radioWPA.Location = New Point(227, 52)
+        radioWPA.Margin = New Padding(4, 3, 4, 3)
+        radioWPA.Name = "radioWPA"
+        radioWPA.Size = New Size(122, 19)
+        radioWPA.TabIndex = 13
+        radioWPA.Text = "WPA/WPA2/WPA3"
+        ToolTip.SetToolTip(radioWPA, "Highly Recommended!!!")
+        radioWPA.UseVisualStyleBackColor = True
+        ' 
+        ' radioWEP
+        ' 
+        radioWEP.AutoSize = True
+        radioWEP.Location = New Point(162, 52)
+        radioWEP.Margin = New Padding(4, 3, 4, 3)
+        radioWEP.Name = "radioWEP"
+        radioWEP.Size = New Size(49, 19)
+        radioWEP.TabIndex = 12
+        radioWEP.Text = "WEP"
+        ToolTip.SetToolTip(radioWEP, "WARNING!!!" & vbCrLf & vbCrLf & "This encryption setting for WiFi networks is HIGHLY not" & vbCrLf & "recommended. Please use WPA/WPA2 instead.")
+        radioWEP.UseVisualStyleBackColor = True
+        ' 
+        ' txtSSID
+        ' 
+        txtSSID.Location = New Point(12, 22)
+        txtSSID.Margin = New Padding(4, 3, 4, 3)
+        txtSSID.Name = "txtSSID"
+        txtSSID.Size = New Size(352, 23)
+        txtSSID.TabIndex = 11
+        ' 
+        ' Label1
+        ' 
+        Label1.AutoSize = True
+        Label1.Location = New Point(6, 3)
+        Label1.Margin = New Padding(4, 0, 4, 0)
+        Label1.Name = "Label1"
+        Label1.Size = New Size(153, 15)
+        Label1.TabIndex = 10
+        Label1.Text = "WiFi Network Name or SSID"
+        ' 
+        ' TabPage2
+        ' 
+        TabPage2.BackColor = SystemColors.Control
+        TabPage2.Controls.Add(txtDigits)
+        TabPage2.Controls.Add(Label7)
+        TabPage2.Controls.Add(txtPeriod)
+        TabPage2.Controls.Add(Label6)
+        TabPage2.Controls.Add(radHOTP)
+        TabPage2.Controls.Add(radTOTP)
+        TabPage2.Controls.Add(btnCreateTOTPQRCode)
+        TabPage2.Controls.Add(txtIssuer)
+        TabPage2.Controls.Add(Label4)
+        TabPage2.Controls.Add(txtSecret)
+        TabPage2.Controls.Add(Label3)
+        TabPage2.Controls.Add(txtAccountName)
+        TabPage2.Controls.Add(Label8)
+        TabPage2.Controls.Add(txtServiceName)
+        TabPage2.Controls.Add(Label9)
+        TabPage2.Location = New Point(4, 24)
+        TabPage2.Margin = New Padding(4, 3, 4, 3)
+        TabPage2.Name = "TabPage2"
+        TabPage2.Padding = New Padding(4, 3, 4, 3)
+        TabPage2.Size = New Size(372, 169)
+        TabPage2.TabIndex = 1
+        TabPage2.Text = "TOTP"
+        ' 
+        ' txtDigits
+        ' 
+        txtDigits.ForeColor = SystemColors.WindowText
+        txtDigits.Location = New Point(296, 181)
+        txtDigits.Margin = New Padding(4, 3, 4, 3)
+        txtDigits.Name = "txtDigits"
+        txtDigits.Size = New Size(67, 23)
+        txtDigits.TabIndex = 28
+        txtDigits.Text = "6"
+        ' 
+        ' Label7
+        ' 
+        Label7.AutoSize = True
+        Label7.Location = New Point(248, 185)
+        Label7.Margin = New Padding(4, 0, 4, 0)
+        Label7.Name = "Label7"
+        Label7.Size = New Size(40, 15)
+        Label7.TabIndex = 29
+        Label7.Text = "Digits:"
+        ' 
+        ' txtPeriod
+        ' 
+        txtPeriod.ForeColor = SystemColors.WindowText
+        txtPeriod.Location = New Point(59, 181)
+        txtPeriod.Margin = New Padding(4, 3, 4, 3)
+        txtPeriod.Name = "txtPeriod"
+        txtPeriod.Size = New Size(67, 23)
+        txtPeriod.TabIndex = 27
+        txtPeriod.Text = "30"
+        ' 
+        ' Label6
+        ' 
+        Label6.AutoSize = True
+        Label6.Location = New Point(6, 185)
+        Label6.Margin = New Padding(4, 0, 4, 0)
+        Label6.Name = "Label6"
+        Label6.Size = New Size(44, 15)
+        Label6.TabIndex = 20
+        Label6.Text = "Period:"
+        ' 
+        ' radHOTP
+        ' 
+        radHOTP.AutoSize = True
+        radHOTP.Location = New Point(282, 150)
+        radHOTP.Margin = New Padding(4, 3, 4, 3)
+        radHOTP.Name = "radHOTP"
+        radHOTP.Size = New Size(56, 19)
+        radHOTP.TabIndex = 26
+        radHOTP.Text = "HOTP"
+        radHOTP.UseVisualStyleBackColor = True
+        ' 
+        ' radTOTP
+        ' 
+        radTOTP.AutoSize = True
+        radTOTP.Checked = True
+        radTOTP.Location = New Point(9, 150)
+        radTOTP.Margin = New Padding(4, 3, 4, 3)
+        radTOTP.Name = "radTOTP"
+        radTOTP.Size = New Size(252, 19)
+        radTOTP.TabIndex = 25
+        radTOTP.TabStop = True
+        radTOTP.Text = "TOTP (Default, this is the most typical type)"
+        radTOTP.UseVisualStyleBackColor = True
+        ' 
+        ' btnCreateTOTPQRCode
+        ' 
+        btnCreateTOTPQRCode.Enabled = False
+        btnCreateTOTPQRCode.Location = New Point(4, 211)
+        btnCreateTOTPQRCode.Margin = New Padding(4, 3, 4, 3)
+        btnCreateTOTPQRCode.Name = "btnCreateTOTPQRCode"
+        btnCreateTOTPQRCode.Size = New Size(359, 27)
+        btnCreateTOTPQRCode.TabIndex = 30
+        btnCreateTOTPQRCode.Text = "Create TOTP QRCode"
+        btnCreateTOTPQRCode.UseVisualStyleBackColor = True
+        ' 
+        ' txtIssuer
+        ' 
+        txtIssuer.ForeColor = Color.Gray
+        txtIssuer.Location = New Point(103, 110)
+        txtIssuer.Margin = New Padding(4, 3, 4, 3)
+        txtIssuer.Name = "txtIssuer"
+        txtIssuer.Size = New Size(260, 23)
+        txtIssuer.TabIndex = 24
+        txtIssuer.Text = "ex: Microsoft"
+        ' 
+        ' Label4
+        ' 
+        Label4.AutoSize = True
+        Label4.Location = New Point(6, 110)
+        Label4.Margin = New Padding(4, 0, 4, 0)
+        Label4.Name = "Label4"
+        Label4.Size = New Size(61, 30)
+        Label4.TabIndex = 19
+        Label4.Text = "Issuer:" & vbCrLf & "(Optional)"
+        ' 
+        ' txtSecret
+        ' 
+        txtSecret.ForeColor = Color.Gray
+        txtSecret.Location = New Point(103, 66)
+        txtSecret.Margin = New Padding(4, 3, 4, 3)
+        txtSecret.Name = "txtSecret"
+        txtSecret.Size = New Size(260, 23)
+        txtSecret.TabIndex = 23
+        txtSecret.Text = "Required"
+        ' 
+        ' Label3
+        ' 
+        Label3.AutoSize = True
+        Label3.Location = New Point(6, 69)
+        Label3.Margin = New Padding(4, 0, 4, 0)
+        Label3.Name = "Label3"
+        Label3.Size = New Size(62, 30)
+        Label3.TabIndex = 18
+        Label3.Text = "Secret:" & vbCrLf & "(Required)"
+        ' 
+        ' txtAccountName
+        ' 
+        txtAccountName.ForeColor = Color.Gray
+        txtAccountName.Location = New Point(103, 29)
+        txtAccountName.Margin = New Padding(4, 3, 4, 3)
+        txtAccountName.Name = "txtAccountName"
+        txtAccountName.Size = New Size(260, 23)
+        txtAccountName.TabIndex = 22
+        txtAccountName.Text = "ex: someone@somedomain.com"
+        ' 
+        ' Label8
+        ' 
+        Label8.AutoSize = True
+        Label8.Location = New Point(6, 32)
+        Label8.Margin = New Padding(4, 0, 4, 0)
+        Label8.Name = "Label8"
+        Label8.Size = New Size(90, 30)
+        Label8.TabIndex = 17
+        Label8.Text = "Account Name:" & vbCrLf & "(Optional)"
+        ' 
+        ' txtServiceName
+        ' 
+        txtServiceName.ForeColor = Color.Gray
+        txtServiceName.Location = New Point(103, 3)
+        txtServiceName.Margin = New Padding(4, 3, 4, 3)
+        txtServiceName.Name = "txtServiceName"
+        txtServiceName.Size = New Size(261, 23)
+        txtServiceName.TabIndex = 21
+        txtServiceName.Text = "ex: Microsoft"
+        ' 
+        ' Label9
+        ' 
+        Label9.AutoSize = True
+        Label9.Location = New Point(6, 7)
+        Label9.Margin = New Padding(4, 0, 4, 0)
+        Label9.Name = "Label9"
+        Label9.Size = New Size(82, 15)
+        Label9.TabIndex = 16
+        Label9.Text = "Service Name:"
+        ' 
+        ' chkHidden
+        ' 
+        chkHidden.AutoSize = True
+        chkHidden.Location = New Point(227, 85)
+        chkHidden.Margin = New Padding(4, 3, 4, 3)
+        chkHidden.Name = "chkHidden"
+        chkHidden.Size = New Size(118, 19)
+        chkHidden.TabIndex = 18
+        chkHidden.Text = "Hidden Network?"
+        ToolTip.SetToolTip(chkHidden, "Check this box if the SSID is hidden when scanning for WiFi networks.")
+        chkHidden.UseVisualStyleBackColor = True
+        ' 
+        ' QRCode_Builder
+        ' 
+        AutoScaleDimensions = New SizeF(7F, 15F)
+        AutoScaleMode = AutoScaleMode.Font
+        ClientSize = New Size(384, 307)
+        Controls.Add(TabControl1)
+        Controls.Add(line)
+        Controls.Add(Label5)
+        FormBorderStyle = FormBorderStyle.FixedSingle
+        Margin = New Padding(4, 3, 4, 3)
+        MaximizeBox = False
+        Name = "QRCode_Builder"
+        Text = "QRCode Builder"
+        TabControl1.ResumeLayout(False)
+        TabPage1.ResumeLayout(False)
+        TabPage1.PerformLayout()
+        TabPage2.ResumeLayout(False)
+        TabPage2.PerformLayout()
+        ResumeLayout(False)
+        PerformLayout()
 
     End Sub
 
