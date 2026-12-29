@@ -1,6 +1,7 @@
 Imports System.IO
 Imports System.Text
 Imports SimpleQR.checkForUpdates
+Imports System.Media
 
 Public Class Form1
     Private Const strMessageBoxTitle As String = "SimpleQR"
@@ -189,22 +190,22 @@ Text to Encode (Max: {0})"
     End Sub
 
     Private Sub BtnAbout_Click(sender As Object, e As EventArgs) Handles btnAbout.Click
-        Dim version() As String = Application.ProductVersion.Split(".".ToCharArray) ' Gets the program version
-        Dim stringBuilder As New StringBuilder
+        Dim page As New TaskDialogPage With {
+            .Caption = $"About {strProgramName}",
+            .Heading = $"About {strProgramName}",
+            .Text = $"Version {versionString}",
+            .Icon = New TaskDialogIcon(SystemIcons.Question),
+            .AllowCancel = True,
+            .DefaultButton = TaskDialogButton.OK,
+            .Buttons = New TaskDialogButtonCollection From {
+                TaskDialogButton.OK
+            },
+            .Footnote = $"Written By Thomas Parkison.{vbCrLf}Copyright Thomas Parkison © 2023-2030.",
+            .SizeToContent = True
+        }
 
-        With stringBuilder
-            .AppendLine(Text)
-            .AppendLine("Written By Tom Parkison")
-            .AppendLine("Copyright Thomas Parkison 2012-2030.")
-            .AppendLine()
-            If File.Exists("tom") Then
-                .AppendLine($"Version {version(VersionPieces.major)}.{version(VersionPieces.minor)} Build {version(VersionPieces.build)} (Update {version(VersionPieces.revision)})")
-            Else
-                .AppendLine($"Version {version(VersionPieces.major)}.{version(VersionPieces.minor)} Build {version(VersionPieces.build)}")
-            End If
-        End With
-
-        MsgBox(stringBuilder.ToString.Trim, MsgBoxStyle.Information, $"About {Text}")
+        SystemSounds.Exclamation.Play()
+        TaskDialog.ShowDialog(Me, page)
     End Sub
 
     Private Sub BtnDecode_Click(sender As Object, e As EventArgs) Handles btnDecode.Click
